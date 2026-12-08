@@ -1,0 +1,1 @@
+# -Motor-Imagery-Based-Brain-Computer-Interface-with-Reduced-EEG-Channels
